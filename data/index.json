@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-11-29",
+      "title": "AI 最新まとめ 2026-11-29",
+      "threeLineSummary": [
+        "AmazonがMuse AIのショッピングブロックを終了するための交渉中と報道",
+        "AMD RyzenおよびRadeon用のllama.cppベンチマークダッシュボードのご紹介",
+        "Nemotron 3.5 Parseの活用：オープンデータ、ファインチューニング、より高速な推論"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-11-29T00:11:06.824Z"
+    },
+    {
       "date": "2026-11-28",
       "title": "AI 最新まとめ 2026-11-28",
       "threeLineSummary": [
@@ -1453,5 +1464,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-11-28T01:45:13.385Z"
+  "updatedAt": "2026-11-29T00:11:06.830Z"
 }
