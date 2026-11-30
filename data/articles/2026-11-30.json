@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T01:00:53.174Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-11-30",
+  "threeLineSummary": [
+    "AMD RyzenおよびRadeon用のllama.cppベンチマークダッシュボードのご紹介",
+    "Nemotron 3.5 Parseを活用：オープンデータ、ファインチューニング、より高速な推論"
+  ],
+  "lead": "2026-11-30 時点で、複数ソースの裏取りが取れた AI 関連トピック 2 件をまとめた。",
+  "sections": [
+    {
+      "heading": "AMD RyzenおよびRadeon用のllama.cppベンチマークダッシュボードのご紹介",
+      "body": "AMD RyzenおよびRadeon向けllama.cppベンチマークダッシュボードのご紹介\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「ベンチマーク」は、AIの性能を測るための共通テスト。学力テストの偏差値のようなものです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Nemotron 3.5 Parseを活用：オープンデータ、ファインチューニング、より高速な推論",
+      "body": "Nemotron 3.5 Parseの活用：オープンデータ、ファインチューニング、より高速な推論\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「ファインチューニング」は、出来上がったAIに追加で学習させて、特定の用途向けに調整すること。専門学校に通わせるようなイメージです。記事に出てくる「推論（インファレンス）」は、AIが実際に考えて答えを出す処理のこと。ここが速い・安いほど実用しやすくなります。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    }
+  ],
+  "xPosts": [
+    "AMD RyzenおよびRadeon用のllama.cppベンチマークダッシュボードのご紹介（公式発表）",
+    "Nemotron 3.5 Parseを活用：オープンデータ、ファインチューニング、より高速な推論（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-11-26T11:37:17.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-11-26T05:05:36.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "headlineOriginal": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "headlineOriginal": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "headlineOriginal": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+      "headlineOriginal": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ジェンソン・ファン氏が今週議会で証言する予定",
+      "headlineOriginal": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "headlineOriginal": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIを何に使うにしても、デートを密かに録音するために使用しないでください",
+      "headlineOriginal": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "headlineOriginal": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 84,
+    "itemsInPool": 84,
+    "clusters": 78,
+    "verifiedTopics": 2,
+    "unverifiedTopics": 76,
+    "elapsedMs": 21230
+  }
+}
