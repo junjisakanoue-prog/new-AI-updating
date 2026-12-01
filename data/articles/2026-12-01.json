@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T08:48:37.481Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-01",
+  "threeLineSummary": [
+    "AmazonがAIネイティブの文書、スプレッドシート、スライドを発表し、MicrosoftとGoogleに挑戦",
+    "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+    "OpenAIが、企業秘密を盗んだとされるAppleに対して訴訟を起こす"
+  ],
+  "lead": "2026-12-01 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "AmazonがAIネイティブの文書、スプレッドシート、スライドを発表し、MicrosoftとGoogleに挑戦",
+      "body": "AWSによると、これらのツール内に存在するAIエージェント「Quick」は、ツール内で積極的な役割を果たすことができるとのことです。\n\n初出は TechCrunch AI [1]。The Verge AI [2]、GIGAZINE [3]、Publickey [4] でも同内容が報じられている。",
+      "why_it_matters": "独立した 4 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+      "body": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。\n\n初出は ITmedia AI+ [1]。GIGAZINE [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "OpenAIが、企業秘密を盗んだとされるAppleに対して訴訟を起こす",
+      "body": "Appleは数か月前、OpenAIが企業秘密を盗んだとして同社を訴えました。これに対しOpenAIは、Appleが元OpenAI従業員を通じて機密情報を盗んだと主張して反訴しました。金曜日にカリフォルニア州で提起された反訴において、ChatGPTの開発元はまた、Appleが競争を妨害し、「脅迫や強要」によってサプライヤーとの関係を損ない、不当な […] を行っていると非難しました。\n\n初出は The Verge AI [1]。Ars Technica AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Appleが複数のニュース出版社とのライセンス契約を通じてSiriのAI応答を改善",
+      "body": "Meta、Anthropic、OpenAIなどの企業に続いて、本日Appleも複数のニュース出版社との「商業的パートナーシップ」を発表しました。これは、Siri AIが「ウェブ上の正確で最新の情報」で応答する能力を強化することを目的としています。これらの新しい契約により、Siri AIの応答には、世界中のニュース媒体からライセンスを受けた「過去およびリアルタイムの報道」を含めることが可能になります。 […]\n\n初出は The Verge AI [1]。TechCrunch AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Hugging Faceにおけるオープンソースの現状：2026年秋",
+      "body": "Hugging Faceにおけるオープンソースの現状：2026年秋\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "エージェントがソフトウェアエンジニアリングを変革する方法",
+      "body": "Google AntigravityのリードであるVarun Mohan氏が、自律型エージェントとGemini 4が日々のソフトウェアエンジニアリングをどのように変革しているかについて語ります。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 6
+    },
+    {
+      "heading": "検索サービスの履歴に関する新しいモデルトレーニングコントロールを導入します。",
+      "body": "新しい設定を使用してGoogleデータを管理しましょう。検索、マップ、ショッピングの履歴を保持しながら、AIトレーニングをオプトアウトできます。設定を更新しましょう。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "AmazonがAIネイティブの文書、スプレッドシート、スライドを発表し、MicrosoftとGoogleに挑戦（4ソースで確認）",
+    "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化（2ソースで確認）",
+    "OpenAIが、企業秘密を盗んだとされるAppleに対して訴訟を起こす（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "confidence": "high",
+      "domainCount": 4,
+      "socialCount": 0,
+      "sourceCount": 4,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T13:47:50.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T13:14:30.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加",
+          "url": "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-01T01:58:00.000Z"
+        },
+        {
+          "n": 4,
+          "source": "Publickey",
+          "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+          "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+          "domain": "publickey1.jp",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-11-30T15:38:48.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-01T02:24:24.000Z"
+        },
+        {
+          "n": 2,
+          "source": "GIGAZINE",
+          "title": "Cursorが「Grok Build」にリブランドされる",
+          "url": "https://gigazine.net/news/20261201-grok-build/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-01T02:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T19:14:07.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Ars Technica AI",
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T14:40:03.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T15:15:41.000Z"
+        },
+        {
+          "n": 2,
+          "source": "TechCrunch AI",
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-11-30T15:05:53.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "State of Open Source on Hugging Face: Fall 2026",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-11-30T22:15:02.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "How agents are reshaping software engineering",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-11-30T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "We're rolling out a new model training control for Search Services History.",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-11-30T15:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "VCがAIモデルの野心に難色を示した後、インドがSoketの2,700万ドルのラウンドをリード",
+      "headlineOriginal": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIロールアップスタートアップのAries Globalが、General Catalystから希薄化しない資金調達で5億ドルを獲得",
+      "headlineOriginal": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "headlineOriginal": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+      "headlineOriginal": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "WeaveMX：資産生成のための構造化マルチエージェントシステムのゼロコードオーケストレーション",
+      "headlineOriginal": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.35783",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "手続き的状態遷移推論のための実画像ベンチマークとしての折り紙",
+      "headlineOriginal": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.36124",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "BoschDreams-7V：長距離自律運転のための制御可能なサラウンドビュー・ビデオワールドモデル",
+      "headlineOriginal": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.36334",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "DKnown-Jev-2：記事レベルの回答・エビデンス分類と事前学習済み言語モデルによる効率的な推論",
+      "headlineOriginal": "DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2611.31056",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 694,
+    "itemsInPool": 723,
+    "clusters": 675,
+    "verifiedTopics": 12,
+    "unverifiedTopics": 663,
+    "elapsedMs": 35692
+  }
+}
