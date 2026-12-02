@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-03",
+      "title": "AI 最新まとめ 2026-12-03",
+      "threeLineSummary": [
+        "OpenAIがChatGPT PlusにDotsエージェントを導入",
+        "生成AIの透明性に関するコンテンツの真正性と検出ツール",
+        "OpenAIとAWSがre:Inventでパートナーシップを拡大"
+      ],
+      "topicCount": 4,
+      "generatedAt": "2026-12-02T15:23:30.962Z"
+    },
+    {
       "date": "2026-12-01",
       "title": "AI 最新まとめ 2026-12-01",
       "threeLineSummary": [
@@ -1485,5 +1496,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:48:37.487Z"
+  "updatedAt": "2026-12-02T15:23:30.969Z"
 }

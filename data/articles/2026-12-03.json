@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T15:23:30.962Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-03",
+  "threeLineSummary": [
+    "OpenAIがChatGPT PlusにDotsエージェントを導入",
+    "生成AIの透明性に関するコンテンツの真正性と検出ツール",
+    "OpenAIとAWSがre:Inventでパートナーシップを拡大"
+  ],
+  "lead": "2026-12-03 時点で、複数ソースの裏取りが取れた AI 関連トピック 4 件をまとめた。",
+  "sections": [
+    {
+      "heading": "OpenAIがChatGPT PlusにDotsエージェントを導入",
+      "body": "OpenAIはまた、ChatGPTモバイルアプリのデザインを「ドット」タブを追加して更新しています\n\n初出は TechCrunch AI [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "生成AIの透明性に関するコンテンツの真正性と検出ツール",
+      "body": "生成AIの透明性を確保するためのコンテンツの真正性と検出ツール\n\n初出は Mistral AI [1]。",
+      "why_it_matters": "開発元の公式発表（Mistral AI）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    },
+    {
+      "heading": "OpenAIとAWSがre:Inventでパートナーシップを拡大",
+      "body": "OpenAIとAWSは、企業がサイバー防御を強化し、AIを実稼働環境に導入できるよう支援するために、パートナーシップを拡大しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、企業どうしのお金や提携の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。業界の力関係が変わると、使えるツールの選択肢にも影響してきます。",
+      "topic_index": 3
+    },
+    {
+      "heading": "DR Tulu 2のご紹介：さまざまなシミュレーション環境でトレーニングされたオープンなディープリサーチエージェント",
+      "body": "DR Tulu 2のご紹介：さまざまなシミュレーション環境でトレーニングされたオープンなディープリサーチエージェント\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 4
+    }
+  ],
+  "xPosts": [
+    "OpenAIがChatGPT PlusにDotsエージェントを導入（2ソースで確認）",
+    "生成AIの透明性に関するコンテンツの真正性と検出ツール（公式発表）",
+    "OpenAIとAWSがre:Inventでパートナーシップを拡大（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T14:35:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T14:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Content authenticity and detection tools for generative AI transparency",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Mistral AI",
+          "title": "Content authenticity and detection tools for generative AI transparency",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "domain": "mistral.ai",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-02T10:43:32.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "OpenAI and AWS expand partnership at re:Invent",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-01T16:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-01T15:56:55.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "AWSが初めてAnthropic Claudeをオンプレミスで提供",
+      "headlineOriginal": "AWS is making Anthropic Claude available on-premises for the first time",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "アンバニ氏のJioが、アクセンチュアとの4億8,000万ドルの合弁事業で米国のエンタープライズAI市場を狙う",
+      "headlineOriginal": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Sequoia、Index、Bessemerが、ウェブをAIエージェントに対応させるためのOraの7,500万ドルの賭けを支援",
+      "headlineOriginal": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Googleが、検索、Discover、AIモードでのお気に入りのウェブサイトの検索をより簡単にします",
+      "headlineOriginal": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "議会はジェンソン・ファン氏をスポーツ感覚で追い詰めるのでしょうか？",
+      "headlineOriginal": "Will Congress hunt Jensen Huang for sport?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "headlineOriginal": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "source": "Publickey",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "headlineOriginal": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "headlineOriginal": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 724,
+    "itemsInPool": 767,
+    "clusters": 715,
+    "verifiedTopics": 4,
+    "unverifiedTopics": 711,
+    "elapsedMs": 26270
+  }
+}
