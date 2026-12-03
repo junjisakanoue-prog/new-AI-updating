@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:02:17.416Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-04",
+  "threeLineSummary": [
+    "Google reveals Gemini 4 Live and Gemini 4 Live Translate wi…",
+    "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ"
+  ],
+  "lead": "2026-12-04 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "body": "Google's voice models are finally getting the Gemini 4 treatment.\n\n初出は Ars Technica AI [1]。The Verge AI [2]、GIGAZINE [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "body": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.\n\n初出は TechCrunch AI [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    },
+    {
+      "heading": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "body": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...\n\n初出は Publickey [1]。GIGAZINE [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: 中）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Introducing mid-conversation instructions in the Gemini API",
+      "body": "Update system instructions and tools mid-conversation while preserving your prompt cache.\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "body": "Generative AI\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 5
+    },
+    {
+      "heading": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "body": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「LLM（大規模言語モデル）」は、ChatGPT や Claude の「頭脳」にあたる、大量の文章を学習して言葉を扱えるようにしたプログラムのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    },
+    {
+      "heading": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "body": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost（3ソースで確認）",
+    "OpenAI rolls out Dots agent to ChatGPT Plus（2ソースで確認）",
+    "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Ars Technica AI",
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T19:21:36.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T19:01:43.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
+          "url": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-03T03:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T14:35:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-02T14:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "confidence": "medium",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Publickey",
+          "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+          "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "domain": "publickey1.jp",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-03T15:29:28.000Z"
+        },
+        {
+          "n": 2,
+          "source": "GIGAZINE",
+          "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+          "url": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-03T03:31:00.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Publickey",
+          "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+          "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+          "domain": "publickey1.jp",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-02T15:55:58.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Introducing mid-conversation instructions in the Gemini API",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T17:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T15:55:32.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T14:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "headlineOriginal": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "The most important indicator in AI hasn’t turned red yet",
+      "headlineOriginal": "The most important indicator in AI hasn’t turned red yet",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "headlineOriginal": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "headlineOriginal": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "My AI shopping agent failed me on Black Friday",
+      "headlineOriginal": "My AI shopping agent failed me on Black Friday",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "LinkedIn still has a ton of AI posts",
+      "headlineOriginal": "LinkedIn still has a ton of AI posts",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "headlineOriginal": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "headlineOriginal": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 539,
+    "itemsInPool": 598,
+    "clusters": 527,
+    "verifiedTopics": 12,
+    "unverifiedTopics": 515,
+    "elapsedMs": 14020
+  }
+}

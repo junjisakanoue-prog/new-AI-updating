@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-04",
+      "title": "AI 最新まとめ 2026-12-04",
+      "threeLineSummary": [
+        "Google reveals Gemini 4 Live and Gemini 4 Live Translate wi…",
+        "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-03T20:02:17.416Z"
+    },
+    {
       "date": "2026-12-03",
       "title": "AI 最新まとめ 2026-12-03",
       "threeLineSummary": [
@@ -1496,5 +1507,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-02T15:23:30.969Z"
+  "updatedAt": "2026-12-03T20:02:17.423Z"
 }
