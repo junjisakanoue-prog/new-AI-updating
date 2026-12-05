@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-05",
+      "title": "AI 最新まとめ 2026-12-05",
+      "threeLineSummary": [
+        "AWSとOpenAIが協力してFDEを展開へ",
+        "カリフォルニア州の公務員によるAIへのアクセスを拡大",
+        "Ash：エッジ向けに構築された主要なフィジカルAIモデル"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-05T01:29:16.552Z"
+    },
+    {
       "date": "2026-12-04",
       "title": "AI 最新まとめ 2026-12-04",
       "threeLineSummary": [
@@ -1507,5 +1518,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-03T20:02:17.423Z"
+  "updatedAt": "2026-12-05T01:29:16.558Z"
 }

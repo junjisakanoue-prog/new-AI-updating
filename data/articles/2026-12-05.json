@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T01:29:16.552Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-05",
+  "threeLineSummary": [
+    "AWSとOpenAIが協力してFDEを展開へ",
+    "カリフォルニア州の公務員によるAIへのアクセスを拡大",
+    "Ash：エッジ向けに構築された主要なフィジカルAIモデル"
+  ],
+  "lead": "2026-12-05 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "AWSとOpenAIが協力してFDEを展開へ",
+      "body": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。\n\n初出は ITmedia AI+ [1]。Publickey [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "カリフォルニア州の公務員によるAIへのアクセスを拡大",
+      "body": "対象となるカリフォルニア州および地方自治体は、ユーザーごとの月額プラットフォーム料金なしで、さらに利用料金が50%オフでChatGPT Enterpriseをご利用いただけます。見積りの依頼方法をご覧ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIを使うときの値段や条件が変わる、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。普段使っているツールの請求や使える範囲に影響する可能性があります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "Ash：エッジ向けに構築された主要なフィジカルAIモデル",
+      "body": "Ash：エッジ向けに構築された主要なフィジカルAIモデル\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "SierraさんはCodexを使って2日間で3か月分の作業を完了します",
+      "body": "SierraはCodexを使用して、従業員が答えを見つけたり、会議の準備をしたり、コードをリリースしたりするのに役立つ社内AIプラットフォームを構築し、拡張しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Qwen 4へようこそ：デバイス上の最先端のインテリジェンス",
+      "body": "Qwen 4へようこそ：デバイス上の最先端のインテリジェンス\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "Gemini APIに会話中の指示を導入",
+      "body": "プロンプトキャッシュを保持しながら、会話の途中でシステムの説明とツールを更新します。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 6
+    },
+    {
+      "heading": "MedGemma 2のご紹介：ヘルスケアAI開発者向けに最も高性能なオープンモデル",
+      "body": "生成AI\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "AWSとOpenAIが協力してFDEを展開へ（2ソースで確認）",
+    "カリフォルニア州の公務員によるAIへのアクセスを拡大（公式発表）",
+    "Ash：エッジ向けに構築された主要なフィジカルAIモデル（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "AWSとOpenAIが協力してFDEを展開へ",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "AWSとOpenAIが協力してFDEを展開へ",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-04T05:08:28.000Z"
+        },
+        {
+          "n": 2,
+          "source": "ITmedia AI+",
+          "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-04T01:41:06.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Publickey",
+          "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+          "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "domain": "publickey1.jp",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-03T15:29:28.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Expanding AI access for California’s public servants",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Ash: a leading Physical AI model built for the edge",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T15:30:06.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Sierra completes 3 months of work in 2 days with Codex",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Introducing mid-conversation instructions in the Gemini API",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-03T17:11:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "OpenAIの年間収益は500億ドル前後と報道されています。",
+      "headlineOriginal": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "headlineOriginal": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIが独立評価者の活動を制限していると、Apollo Researchの幹部が語る",
+      "headlineOriginal": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Ars Live：AIが社会にもたらす恩恵を確実に得る方法",
+      "headlineOriginal": "Ars Live: How to make sure AI benefits society",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ジェンソン・ファン氏の証言により、Nvidiaの混乱がさらに深刻に",
+      "headlineOriginal": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "トランプ氏はジェンセン・ファン氏について態度を変えているのか？それともそうではないのか？",
+      "headlineOriginal": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Nvidiaのジェンセン・ファンCEOの信頼性が上院で損なわれる",
+      "headlineOriginal": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "DoorDashのシステムが「自動化されたAIツール」を使用してハッキングされた",
+      "headlineOriginal": "DoorDash systems were hacked using ‘automated AI tools’",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 570,
+    "itemsInPool": 628,
+    "clusters": 561,
+    "verifiedTopics": 11,
+    "unverifiedTopics": 550,
+    "elapsedMs": 21616
+  }
+}
