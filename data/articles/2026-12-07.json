@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T00:51:22.712Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-07",
+  "threeLineSummary": [
+    "OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています",
+    "カリフォルニア州の公務員によるAIへのアクセスを拡大",
+    "Ash：エッジ向けに構築された主要なフィジカルAIモデル"
+  ],
+  "lead": "2026-12-07 時点で、複数ソースの裏取りが取れた AI 関連トピック 3 件をまとめた。",
+  "sections": [
+    {
+      "heading": "OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています",
+      "body": "OpenAIとAnthropicは、連邦保安機関の警戒心を煽ったと思われる最近の研究について議論する共同声明を発表しました。\n\n初出は TechCrunch AI [1]。The Verge AI [2]、OpenAI Blog [3]、Simon Willison [4] でも同内容が報じられている。",
+      "why_it_matters": "独立した 4 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "カリフォルニア州の公務員によるAIへのアクセスを拡大",
+      "body": "対象となるカリフォルニア州および地方自治体は、ユーザーごとの月額プラットフォーム料金なしでChatGPT Enterpriseを利用でき、さらに使用料が50%割引になります。見積もりをリクエストする方法をご覧ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIを使うときの値段や条件が変わる、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。普段使っているツールの請求や使える範囲に影響する可能性があります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "Ash：エッジ向けに構築された主要なフィジカルAIモデル",
+      "body": "Ash：エッジ向けに構築された主要なフィジカルAIモデル\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    }
+  ],
+  "xPosts": [
+    "OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています（4ソースで確認）",
+    "カリフォルニア州の公務員によるAIへのアクセスを拡大（公式発表）",
+    "Ash：エッジ向けに構築された主要なフィジカルAIモデル（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "confidence": "high",
+      "domainCount": 4,
+      "socialCount": 0,
+      "sourceCount": 4,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-05T20:22:40.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-05T19:49:32.000Z"
+        },
+        {
+          "n": 3,
+          "source": "OpenAI Blog",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "n": 4,
+          "source": "Simon Willison",
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-05T18:13:53.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Expanding AI access for California’s public servants",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Ash: a leading Physical AI model built for the edge",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-04T15:30:06.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "headlineOriginal": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "headlineOriginal": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+      "headlineOriginal": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
+      "headlineOriginal": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "headlineOriginal": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Vibe-codingスタートアップのAnythingが、1億ドルの評価額に達してから1年後にAIアプリビルダーを閉鎖",
+      "headlineOriginal": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "トッド・ブランシェ司法長官は、Nvidiaが犯罪を犯したとは考えていない",
+      "headlineOriginal": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "headlineOriginal": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 72,
+    "itemsCollected": 92,
+    "itemsInPool": 126,
+    "clusters": 86,
+    "verifiedTopics": 3,
+    "unverifiedTopics": 83,
+    "elapsedMs": 21607
+  }
+}
