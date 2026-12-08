@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:19:26.208Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-08",
+  "threeLineSummary": [
+    "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTfor…",
+    "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持…",
+    "GoogleとKaggleの新しいAI評価集中コースに参加しましょう"
+  ],
+  "lead": "2026-12-08 時点で、複数ソースの裏取りが取れた AI 関連トピック 3 件をまとめた。",
+  "sections": [
+    {
+      "heading": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "body": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。\n\n初出は ITmedia AI+ [1]。Publickey [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "body": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。\n\n初出は ITmedia AI+ [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「GPU」は、AIの計算に使う高性能な半導体。AI開発ではこれの確保がコストと速度を左右します。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "GoogleとKaggleの新しいAI評価集中コースに参加しましょう",
+      "body": "Googleは、Kaggleと共同で新しい5日間のAI評価集中コースを開始します。現在、登録受付中です。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    }
+  ],
+  "xPosts": [
+    "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表（2ソースで確認）",
+    "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように（2ソースで確認）",
+    "GoogleとKaggleの新しいAI評価集中コースに参加しましょう（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T01:42:11.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Publickey",
+          "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+          "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+          "domain": "publickey1.jp",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-07T15:16:33.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T00:30:40.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-07T18:26:12.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-07T18:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "headlineOriginal": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "headlineOriginal": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+      "headlineOriginal": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "再確認すべき事実とは？ニューロシンボリックLLM推論における証明書に基づくエビデンスの再検証",
+      "headlineOriginal": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.07766",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+      "headlineOriginal": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "headlineOriginal": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Instinct と DoorDash が提携し、エージェント主導の配達サービスを提供",
+      "headlineOriginal": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "headlineOriginal": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 385,
+    "itemsInPool": 431,
+    "clusters": 382,
+    "verifiedTopics": 3,
+    "unverifiedTopics": 379,
+    "elapsedMs": 16017
+  }
+}

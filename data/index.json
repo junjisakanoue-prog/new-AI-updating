@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-08",
+      "title": "AI 最新まとめ 2026-12-08",
+      "threeLineSummary": [
+        "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTfor…",
+        "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持…",
+        "GoogleとKaggleの新しいAI評価集中コースに参加しましょう"
+      ],
+      "topicCount": 3,
+      "generatedAt": "2026-12-08T06:19:26.208Z"
+    },
+    {
       "date": "2026-12-07",
       "title": "AI 最新まとめ 2026-12-07",
       "threeLineSummary": [
@@ -1540,5 +1551,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-07T00:51:22.720Z"
+  "updatedAt": "2026-12-08T06:19:26.217Z"
 }
