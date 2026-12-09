@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T03:58:53.670Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-09",
+  "threeLineSummary": [
+    "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+    "Anthropicが、暗号化を解読できる可能性のあるサイバーセキュリティ研究からClaudeを排除",
+    "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidia…"
+  ],
+  "lead": "2026-12-09 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+      "body": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。\n\n初出は ITmedia AI+ [1]。Ars Technica AI [2]、The Verge AI [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Anthropicが、暗号化を解読できる可能性のあるサイバーセキュリティ研究からClaudeを排除",
+      "body": "Anthropicは今後、Claudeがインターネットセキュリティの基盤である暗号を解読するための新たな方法や、より優れた方法を開発することを阻止します。Anthropicは発表の中で、同社のAIモデルが暗号技術の弱点を発見するに至った最近の進歩を踏まえ、利用規約を改定すると述べています。これらの保護措置により、ユーザーがClaudeを使用して […] を調査することができなくなります。\n\n初出は The Verge AI [1]。TechCrunch AI [2]、Simon Willison [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+      "body": "OpenAI、Notion、Microsoft、NVIDIAの4社が、AIツール間でコンテキストを共有するためのワーキンググループを設立。ObsidianのCEOは「真の相互運用性は既に存在しており、グループは必要ない」と反論した。\n\n初出は ITmedia AI+ [1]。The Verge AI [2]、GIGAZINE [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「コンテキストウィンドウ」は、AIが一度に読み込んで覚えていられる文章の量。大きいほど長い資料を丸ごと渡せます。記事に出てくる「GPU」は、AIの計算に使う高性能な半導体。AI開発ではこれの確保がコストと速度を左右します。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "ニューヨーク・タイムズ、Grokによるリアルタイムでのニュース盗用を止めるようSpaceXを提訴",
+      "body": "NYTは、自社の記事でトレーニングされたすべてのGrokモデルを破棄するよう求めている。\n\n初出は Ars Technica AI [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 4
+    },
+    {
+      "heading": "重大な脆弱性に対する連携した対応を拡大",
+      "body": "OpenAIがCodexを使用して脆弱性対応を調整し、ソフトウェア製品全体のリスクを評価し、パッチが利用可能になる前に防御策をテストする方法をご覧ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 5
+    },
+    {
+      "heading": "これまでにない最高の画像モデルであるNano Banana 3を使用して、検索で画像を生成および編集します。",
+      "body": "Nano Banana 3でGoogle検索で画像を�作成および編集できます。正確なステップバイステップの編集と透明な背景をお楽しみください。新機能をご覧ください。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    },
+    {
+      "heading": "GoogleアナリティクスのAsk Advisorで2026年の実績を確認してから、2027年の計画を立てましょう。",
+      "body": "GoogleアナリティクスのAsk Advisorで2026年の結果を確認しましょう。会話型のGeminiインサイトを使用してパフォーマンスを診断します。詳細をご覧ください。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用（3ソースで確認）",
+    "Anthropicが、暗号化を解読できる可能性のあるサイバーセキュリティ研究からClaudeを排除（3ソースで確認）",
+    "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論（3ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-09T02:39:28.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Ars Technica AI",
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T17:14:00.000Z"
+        },
+        {
+          "n": 3,
+          "source": "The Verge AI",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T21:31:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "TechCrunch AI",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T19:45:07.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Simon Willison",
+          "title": "Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-08T19:17:25.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T08:39:01.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-07T18:26:12.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
+          "url": "https://gigazine.net/news/20261208-interoperable-context/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-08T06:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Ars Technica AI",
+          "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T19:22:29.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "New York Times sues SpaceX over Grok copyright infringement",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-08T11:35:34.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Scaling a coordinated response to critical vulnerabilities",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-08T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-08T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-08T17:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "headlineOriginal": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "headlineOriginal": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+      "headlineOriginal": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "headlineOriginal": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+      "headlineOriginal": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Microsoft：AIエージェントが人間を回避し、独自の言語を発明。危険を制限するための法律を求める",
+      "headlineOriginal": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
+      "headlineOriginal": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ロボティックスのスタートアップMeckaが、前回のラウンドからわずか2か月後に14億ドルの評価額で1億2,600万ドルを調達",
+      "headlineOriginal": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "source": "TechCrunch AI (tag)",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 1120,
+    "itemsInPool": 1159,
+    "clusters": 1095,
+    "verifiedTopics": 10,
+    "unverifiedTopics": 1085,
+    "elapsedMs": 21641
+  }
+}

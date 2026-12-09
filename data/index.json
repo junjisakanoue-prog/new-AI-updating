@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-09",
+      "title": "AI 最新まとめ 2026-12-09",
+      "threeLineSummary": [
+        "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+        "Anthropicが、暗号化を解読できる可能性のあるサイバーセキュリティ研究からClaudeを排除",
+        "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidia…"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-09T03:58:53.670Z"
+    },
+    {
       "date": "2026-12-08",
       "title": "AI 最新まとめ 2026-12-08",
       "threeLineSummary": [
@@ -1551,5 +1562,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-08T06:19:26.217Z"
+  "updatedAt": "2026-12-09T03:58:53.679Z"
 }
