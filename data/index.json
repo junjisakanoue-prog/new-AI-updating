@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-11",
+      "title": "AI 最新まとめ 2026-12-11",
+      "threeLineSummary": [
+        "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+        "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日…",
+        "New updates to SynthID Detector"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-11T09:32:27.989Z"
+    },
+    {
       "date": "2026-12-10",
       "title": "AI 最新まとめ 2026-12-10",
       "threeLineSummary": [
@@ -1573,5 +1584,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-10T08:00:45.084Z"
+  "updatedAt": "2026-12-11T09:32:27.995Z"
 }
