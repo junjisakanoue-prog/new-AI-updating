@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T09:59:39.091Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-12",
+  "threeLineSummary": [
+    "OpenAI、GPT-6.3 Astraが動画と音声をネイティブに理解できるようになったと発表",
+    "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+    "GPT‑6.3 Astraのご紹介"
+  ],
+  "lead": "2026-12-12 時点で、複数ソースの裏取りが取れた AI 関連トピック 6 件をまとめた。",
+  "sections": [
+    {
+      "heading": "OpenAI、GPT-6.3 Astraが動画と音声をネイティブに理解できるようになったと発表",
+      "body": "OpenAIは、新しくより効率的な主力AIモデルであるGPT-6.3 Astraをリリースします。同社によると、このモデルは初めて音声と映像をネイティブに認識できるとのことです。これまでは、まず動きや音声を静止画像やテキストの文字起こしに変換するツールを使用していましたが、GPT-6.3 Astraはこうした情報を直接処理できるようになりました。その結果、大きな […]\n\n初出は The Verge AI [1]。Simon Willison [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "body": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。\n\n初出は ITmedia AI+ [1]。GIGAZINE [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "GPT‑6.3 Astraのご紹介",
+      "body": "最も困難な作業に対応する新しい主力モデル、GPT‑6.3 Astraをご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    },
+    {
+      "heading": "10年：画期的な論文から100万件のAIによる眼科検査へ",
+      "body": "ヘルス＆バイオサイエンス\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 4
+    },
+    {
+      "heading": "MozillaがGPT-6 Cyberを使用して146件のFirefoxバグを発見した方法",
+      "body": "Mozillaは、GPT-6 Cyberを使用した約3週間のテストで、146件のFirefoxのバグを発見したと報告しました。同社のブラウザエンジニアが、ユーザーに提供される前に、検出結果を評価し、修正内容を確認します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 5
+    },
+    {
+      "heading": "Amazon S3からHugging Faceバケットへのペタバイト規模のストリーミングコピー",
+      "body": "Amazon S3からHugging Faceバケットへのペタバイト規模のストリーミングコピー\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    }
+  ],
+  "xPosts": [
+    "OpenAI、GPT-6.3 Astraが動画と音声をネイティブに理解できるようになったと発表（2ソースで確認）",
+    "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に（2ソースで確認）",
+    "GPT‑6.3 Astraのご紹介（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Simon Willison",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-11T22:30:41.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-11T03:32:56.000Z"
+        },
+        {
+          "n": 2,
+          "source": "GIGAZINE",
+          "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
+          "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-11T03:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Introducing GPT‑6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "10 years: From a landmark paper to one million AI eye screenings",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "10 years: From a landmark paper to one million AI eye screenings",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T17:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "ChemWind-GNN：PM2.5とO3の統合予測のための物理学に基づくグラフニューラルネットワーク",
+      "headlineOriginal": "ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15849",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "headlineOriginal": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Zooxの共同創業者による最新プロジェクトは、形状を変える配達ロボット",
+      "headlineOriginal": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "GoogleのSynthID検出ツールが現在C2PAメタデータをチェックしています",
+      "headlineOriginal": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "セックス、薬物、そしてセキュリティクリアランス：AIの国営化に伴う問題",
+      "headlineOriginal": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "エリザベス・ウォーレン上院議員がAI業界に矛先を向ける",
+      "headlineOriginal": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "headlineOriginal": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "抗議の声を受けて、Chamberlainは自社がユーザーのデータを所有していないと判断",
+      "headlineOriginal": "After outcry, Chamberlain decides it doesn’t own your data",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 426,
+    "itemsInPool": 506,
+    "clusters": 418,
+    "verifiedTopics": 6,
+    "unverifiedTopics": 412,
+    "elapsedMs": 25187
+  }
+}
