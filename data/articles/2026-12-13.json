@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:50:21.277Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-13",
+  "threeLineSummary": [
+    "OpenAIによると、GPT-6.3 Astraは現在、動画と音声をネイティブに理解できるようになったとのことです。",
+    "GPT‑6.3 Astraのご紹介",
+    "10年：画期的な論文から100万件のAIによる眼科検査へ"
+  ],
+  "lead": "2026-12-13 時点で、複数ソースの裏取りが取れた AI 関連トピック 3 件をまとめた。",
+  "sections": [
+    {
+      "heading": "OpenAIによると、GPT-6.3 Astraは現在、動画と音声をネイティブに理解できるようになったとのことです。",
+      "body": "OpenAIは、新しくより効率的な主力AIモデルであるGPT-6.3 Astraをリリースします。同社によると、このモデルは初めて音声と映像をネイティブに認識できるとのことです。これまでは、まず動きや音声を静止画像やテキストの文字起こしに変換するツールを使用していましたが、GPT-6.3 Astraはこうした情報を直接処理できるようになりました。その結果、大きな […]\n\n初出は The Verge AI [1]。Simon Willison [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "GPT‑6.3 Astraのご紹介",
+      "body": "最も困難な作業に対応する新しい主力モデル、GPT‑6.3 Astraをご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "10年：画期的な論文から100万件のAIによる眼科検査へ",
+      "body": "ヘルス＆バイオサイエンス\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 3
+    }
+  ],
+  "xPosts": [
+    "OpenAIによると、GPT-6.3 Astraは現在、動画と音声をネイティブに理解できるようになったとのことです。（2ソースで確認）",
+    "GPT‑6.3 Astraのご紹介（公式発表）",
+    "10年：画期的な論文から100万件のAIによる眼科検査へ（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Simon Willison",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-11T22:30:41.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Introducing GPT‑6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "10 years: From a landmark paper to one million AI eye screenings",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "10 years: From a landmark paper to one million AI eye screenings",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T17:00:02.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "headlineOriginal": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "研究者がビデオゲームでAIによるサイバー攻撃を阻止",
+      "headlineOriginal": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIとAnthropicの元安全性担当者が、元雇用主を規制するために議員に働きかける",
+      "headlineOriginal": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAI、大幅な収益減速が見られると報道",
+      "headlineOriginal": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIの新しい水と電力に関する数値は、全体像を見落としています",
+      "headlineOriginal": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIによるファン映画には、低予算の先駆的作品にあった人間的な魅力がまったくありません。",
+      "headlineOriginal": "AI fan films have none of their low-budget predecessors’ human charm",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "headlineOriginal": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Zooxの共同創業者による最新プロジェクトは、形状を変えることができる配達ロボット",
+      "headlineOriginal": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 48,
+    "itemsCollected": 55,
+    "itemsInPool": 136,
+    "clusters": 51,
+    "verifiedTopics": 3,
+    "unverifiedTopics": 48,
+    "elapsedMs": 28570
+  }
+}
