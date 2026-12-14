@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-14",
+      "title": "AI 最新まとめ 2026-12-14",
+      "threeLineSummary": [
+        "GoogleのSynthID Detectorが現在C2PAメタデータをチェックしています",
+        "GPT‑6.3 Astraのご紹介",
+        "10年：画期的な論文から100万件のAIによる眼科検査へ"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-14T08:25:09.952Z"
+    },
+    {
       "date": "2026-12-13",
       "title": "AI 最新まとめ 2026-12-13",
       "threeLineSummary": [
@@ -1606,5 +1617,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-13T07:50:21.283Z"
+  "updatedAt": "2026-12-14T08:25:09.958Z"
 }

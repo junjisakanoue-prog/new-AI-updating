@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:25:09.952Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-14",
+  "threeLineSummary": [
+    "GoogleのSynthID Detectorが現在C2PAメタデータをチェックしています",
+    "GPT‑6.3 Astraのご紹介",
+    "10年：画期的な論文から100万件のAIによる眼科検査へ"
+  ],
+  "lead": "2026-12-14 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "GoogleのSynthID Detectorが現在C2PAメタデータをチェックしています",
+      "body": "現在、GoogleのSynthID DetectorはC2PAコンテンツ認証情報も検出できるようになり、AIが生成または編集したメディアの事例をより多くフラグ付けし、その作成方法に関する背景情報を提供できるようになりました。SynthIDは、Googleが開発した透かし技術で、アップロードされたコンテンツがAIによって作成または編集されたかどうかを示すことができますが、現在サポートしている企業はごくわずかです。これには […]が含まれます。\n\n初出は The Verge AI [1]。Google AI Blog [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 1
+    },
+    {
+      "heading": "GPT‑6.3 Astraのご紹介",
+      "body": "最も困難な作業に対応する新しい主力モデル、GPT‑6.3 Astraをご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "10年：画期的な論文から100万件のAIによる眼科検査へ",
+      "body": "ヘルス＆バイオサイエンス\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 3
+    },
+    {
+      "heading": "MozillaがGPT-6 Cyberを使用して146件のFirefoxバグを発見した方法",
+      "body": "Mozillaは、GPT-6 Cyberを使用した約3週間のテストで、146件のFirefoxのバグを発見したと報告しました。同社のブラウザエンジニアが、ユーザーに提供される前に、検出結果を評価し、修正を確認します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Amazon S3からHugging Faceバケットへのペタバイト規模のストリーミングコピー",
+      "body": "Amazon S3からHugging Faceバケットへのペタバイト規模のストリーミングコピー\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "サンフランシスコへの投資",
+      "body": "OpenAIは、ハウジング・アクセラレーター・ファンドに最大1億ドルの融資を行うことを約束しています。その目的は、サンフランシスコで停滞している住宅プロジェクトの着工を支援することです。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、企業どうしのお金や提携の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。業界の力関係が変わると、使えるツールの選択肢にも影響してきます。",
+      "topic_index": 6
+    },
+    {
+      "heading": "人権擁護活動家の功績を称える",
+      "body": "人権デーに際し、OpenAIはAIを使用する人権擁護者のためのリソースを共有します。アカウントの保護、データの管理、懸念事項の報告方法についてご確認ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "GoogleのSynthID Detectorが現在C2PAメタデータをチェックしています（2ソースで確認）",
+    "GPT‑6.3 Astraのご紹介（公式発表）",
+    "10年：画期的な論文から100万件のAIによる眼科検査へ（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-11T23:13:05.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Google AI Blog",
+          "title": "New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-10T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Introducing GPT‑6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "10 years: From a landmark paper to one million AI eye screenings",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "10 years: From a landmark paper to one million AI eye screenings",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T17:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-11T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Investing in San Francisco",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-10T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "Honoring human rights defenders",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-10T14:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "headlineOriginal": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIが性能を確かめながらCADを修正",
+      "headlineOriginal": "AIが性能を確かめながらCADを修正",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "headlineOriginal": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "headlineOriginal": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "LLM翻訳を第一階論理に評価する：表層的類似性と証明器の精度",
+      "headlineOriginal": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.18742",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "headlineOriginal": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "headlineOriginal": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "headlineOriginal": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 532,
+    "itemsInPool": 532,
+    "clusters": 523,
+    "verifiedTopics": 9,
+    "unverifiedTopics": 514,
+    "elapsedMs": 21810
+  }
+}
