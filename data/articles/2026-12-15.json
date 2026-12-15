@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T14:31:41.700Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-15",
+  "threeLineSummary": [
+    "Googleの新しいGeminiエージェントがMuseとInstinctに挑む",
+    "6,000万件のAIインタラクションから学んだ3つのこと",
+    "プログラムによる推論：リクエストを自己検証プログラムにコンパイルする"
+  ],
+  "lead": "2026-12-15 時点で、複数ソースの裏取りが取れた AI 関連トピック 6 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Googleの新しいGeminiエージェントがMuseとInstinctに挑む",
+      "body": "Googleは、米国、カナダ、オーストラリア、韓国のユーザーに新しいGeminiエージェントを提供しています。\n\n初出は TechCrunch AI [1]。Wired AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "6,000万件のAIインタラクションから学んだ3つのこと",
+      "body": "現在、AIは5つの職業のうちほぼ4つに影響を及ぼしていますが、10件の会話のうち9件は職場外で行われています。最新のATLASデータからわかるその他の点を以下にご紹介します。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    },
+    {
+      "heading": "プログラムによる推論：リクエストを自己検証プログラムにコンパイルする",
+      "body": "プログラムによる推論：リクエストを自己検証プログラムにコンパイルする\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「推論（インファレンス）」は、AIが実際に考えて答えを出す処理のこと。ここが速い・安いほど実用しやすくなります。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "OpenAIとNORADが「NORAD Tracks Santa」にさらなるホリデーマジックをもたらす",
+      "body": "ホリデーワークショップで、OpenAIとNORADによる3つのホリデーアクティビティを体験しましょう。エルフに着せ替えをしたり、自分だけの玩具をデザインしたり、定番のホリデー物語を自分流にアレンジしたりしましょう。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "保険が解決策でしょうか？",
+      "body": "ディーン・ボール氏は、保険会社が独立した評価を活用して、研究施設内で最先端のAIエージェントの制御を失うリスクに価格を設定する方法について考察しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIを使うときの値段や条件が変わる、という話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。普段使っているツールの請求や使える範囲に影響する可能性があります。",
+      "topic_index": 5
+    },
+    {
+      "heading": "超知能の時代における人間の理解力の維持",
+      "body": "OpenAIは、AI研究を人間の監督下で進める計画の概要と、完全な再帰的自己改善を目指さない理由を説明しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 6
+    }
+  ],
+  "xPosts": [
+    "Googleの新しいGeminiエージェントがMuseとInstinctに挑む（2ソースで確認）",
+    "6,000万件のAIインタラクションから学んだ3つのこと（公式発表）",
+    "プログラムによる推論：リクエストを自己検証プログラムにコンパイルする（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Google’s new Gemini agent takes on Muse and Instinct",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-14T17:00:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Wired AI",
+          "title": "Google Takes on Meta’s Muse With Gemini Agent",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "domain": "wired.com",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-14T17:01:57.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "3 things we learned from 60 million AI interactions",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "3 things we learned from 60 million AI interactions",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-15T14:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-14T21:49:44.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-14T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Is insurance the answer?",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-14T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Preserving human understanding in the age of superintelligence",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-14T12:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "Freebuffが1,500万ドルを調達。広告収入で無料のAIツールを提供できると見込む",
+      "headlineOriginal": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "英国のCMAが、InstinctをブロックしたWhatsAppに対し、他のAIエージェントを許可するよう命じる",
+      "headlineOriginal": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ClaudeでiOSおよびAndroid用のウィジェットを作成できるようになりました",
+      "headlineOriginal": "Claude now lets you create widgets on iOS and Android",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Neuralwattは、新しい発電所を建設することなく推論能力を2倍にできると主張しています。その方法をご紹介します。",
+      "headlineOriginal": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2026年、AIエンターテイメントはまだあまりにも粗雑だった。",
+      "headlineOriginal": "In 2026, AI entertainment was still too sloppy for its own good",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "バイブコード化されたファームウェアが拡散する中、富士フイルムが警告を発する",
+      "headlineOriginal": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIはロボットに考えることを教えました。次は、動き方を学ぶ必要があります。",
+      "headlineOriginal": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "headlineOriginal": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 952,
+    "itemsInPool": 988,
+    "clusters": 940,
+    "verifiedTopics": 6,
+    "unverifiedTopics": 934,
+    "elapsedMs": 33667
+  }
+}

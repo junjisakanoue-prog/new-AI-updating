@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-15",
+      "title": "AI 最新まとめ 2026-12-15",
+      "threeLineSummary": [
+        "Googleの新しいGeminiエージェントがMuseとInstinctに挑む",
+        "6,000万件のAIインタラクションから学んだ3つのこと",
+        "プログラムによる推論：リクエストを自己検証プログラムにコンパイルする"
+      ],
+      "topicCount": 6,
+      "generatedAt": "2026-12-15T14:31:41.700Z"
+    },
+    {
       "date": "2026-12-14",
       "title": "AI 最新まとめ 2026-12-14",
       "threeLineSummary": [
@@ -1617,5 +1628,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-14T08:25:09.958Z"
+  "updatedAt": "2026-12-15T14:31:41.706Z"
 }
