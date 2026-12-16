@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-16",
+      "title": "AI 最新まとめ 2026-12-16",
+      "threeLineSummary": [
+        "Gemini Decision 2：フロンティア意思決定モデル",
+        "Gemini 4が科学者の研究を加速させるのにどのように役立っているか",
+        "NVIDIA Kumo-Labsの表形式言語予測モデルが、LLMに表形式のコンテキスト内学習をもたらす"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-16T08:52:35.768Z"
+    },
+    {
       "date": "2026-12-15",
       "title": "AI 最新まとめ 2026-12-15",
       "threeLineSummary": [
@@ -1628,5 +1639,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-15T14:31:41.706Z"
+  "updatedAt": "2026-12-16T08:52:35.776Z"
 }
