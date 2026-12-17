@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T22:38:24.752Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-18",
+  "threeLineSummary": [
+    "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+    "Pushing the frontier of natural conversations with Gemini L…",
+    "States sue AI giants to halt ‘ultrahazardous’ AI development"
+  ],
+  "lead": "2026-12-18 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "body": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。\n\n初出は ITmedia AI+ [1]。GIGAZINE [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "body": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\n\n初出は DeepMind Blog [1]。Google AI Blog [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    },
+    {
+      "heading": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "body": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]\n\n初出は The Verge AI [1]。GIGAZINE [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Global post-election report",
+      "body": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Introducing EmbeddingGemma for Biomedicine",
+      "body": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「マルチモーダル」は、文章だけでなく画像・音声・動画もまとめて扱えることです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 5
+    },
+    {
+      "heading": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "body": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    },
+    {
+      "heading": "Mistral 5. Nano and Flash",
+      "body": "Mistral 5. Nano and Flash\n\n初出は Mistral AI [1]。",
+      "why_it_matters": "開発元の公式発表（Mistral AI）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル（2ソースで確認）",
+    "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1（2ソースで確認）",
+    "States sue AI giants to halt ‘ultrahazardous’ AI development（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-17T00:05:30.000Z"
+        },
+        {
+          "n": 2,
+          "source": "ITmedia AI+",
+          "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-16T21:44:56.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能",
+          "url": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-17T02:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T20:03:38.000Z"
+        },
+        {
+          "n": 2,
+          "source": "DeepMind Blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T16:00:35.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Google AI Blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-16T13:13:06.000Z"
+        },
+        {
+          "n": 2,
+          "source": "GIGAZINE",
+          "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+          "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-17T01:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Global post-election report",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-17T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Introducing EmbeddingGemma for Biomedicine",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-17T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-17T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "Mistral 5. Nano and Flash",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Mistral AI",
+          "title": "Mistral 5. Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "domain": "mistral.ai",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-17T12:00:06.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "headlineOriginal": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.26017",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "headlineOriginal": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "headlineOriginal": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "headlineOriginal": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Congress found a guy they’re madder at than Jensen Huang",
+      "headlineOriginal": "Congress found a guy they’re madder at than Jensen Huang",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "headlineOriginal": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "headlineOriginal": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "headlineOriginal": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 522,
+    "itemsInPool": 576,
+    "clusters": 510,
+    "verifiedTopics": 11,
+    "unverifiedTopics": 499,
+    "elapsedMs": 25006
+  }
+}
