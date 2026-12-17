@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-17",
+      "title": "AI 最新まとめ 2026-12-17",
+      "threeLineSummary": [
+        "Gemini Live 1とGemini Live Duplex 1で自然な会話の限界を押し広げる",
+        "Googleが、学校にAIによる要約の検索使用を義務付ける計画を中止",
+        "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-17T00:42:29.425Z"
+    },
+    {
       "date": "2026-12-16",
       "title": "AI 最新まとめ 2026-12-16",
       "threeLineSummary": [
@@ -1639,5 +1650,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-16T08:52:35.776Z"
+  "updatedAt": "2026-12-17T00:42:29.431Z"
 }

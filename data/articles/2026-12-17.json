@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:42:29.425Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-17",
+  "threeLineSummary": [
+    "Gemini Live 1とGemini Live Duplex 1で自然な会話の限界を押し広げる",
+    "Googleが、学校にAIによる要約の検索使用を義務付ける計画を中止",
+    "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始"
+  ],
+  "lead": "2026-12-17 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Gemini Live 1とGemini Live Duplex 1で自然な会話の限界を押し広げる",
+      "body": "Gemini Live 1とGemini Live Duplex 1で自然な会話の限界を押し広げる\n\n初出は DeepMind Blog [1]。Google AI Blog [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Googleが、学校にAIによる要約の検索使用を義務付ける計画を中止",
+      "body": "Googleは、連邦取引委員会（FTC）との和解において、学校向け製品にAI概要やその他の機能を義務付けるポリシーを撤回しました。水曜日、Googleのバイスプレジデント兼教育部門ゼネラルマネージャーのクリス・フィリップス氏はブログ記事で、Googleがまもなく学校の管理者に対し、「 […] を備えていないバージョンの検索を選択できるようにする」と述べました。\n\n初出は The Verge AI [1]。TechCrunch AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "body": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。\n\n初出は ITmedia AI+ [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Gemini 4が科学者の研究を加速させるのにどのように役立っているか",
+      "body": "Gemini 4が科学者の研究を加速させるのにどのように役立っているか\n\n初出は DeepMind Blog [1]。Google AI Blog [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 4
+    },
+    {
+      "heading": "疾病の発生に対する地球規模のレジリエンスの構築",
+      "body": "Earth AI\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "ハグする顔のメモシリーズ",
+      "body": "ハグする顔のメモシリーズ\n\n初出は Hugging Face Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Hugging Face Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    },
+    {
+      "heading": "ドイツテレコムが会話をつながりに変える方法",
+      "body": "ドイツテレコムがOpenAIモデルとCodexを活用して、電話通話にリアルタイムのAI翻訳を組み込み、言語の壁を打ち破り、イノベーションを加速させている方法をご覧ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Gemini Live 1とGemini Live Duplex 1で自然な会話の限界を押し広げる（2ソースで確認）",
+    "Googleが、学校にAIによる要約の検索使用を義務付ける計画を中止（2ソースで確認）",
+    "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T20:03:38.000Z"
+        },
+        {
+          "n": 2,
+          "source": "DeepMind Blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T16:00:35.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Google AI Blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-16T18:20:59.000Z"
+        },
+        {
+          "n": 2,
+          "source": "TechCrunch AI",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-16T17:39:53.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-16T02:22:44.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Gemini’s computer use is now free on Mac",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-15T21:45:14.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "How Gemini 4 is helping scientists accelerate their research",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-15T17:53:30.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Google AI Blog",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-15T17:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Building planetary resilience against disease outbreaks",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Building planetary resilience against disease outbreaks",
+          "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T21:50:44.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Hugging Face Memo Series",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Hugging Face Blog",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "domain": "huggingface.co",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T12:20:44.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "How Deutsche Telekom turns conversation into connection",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-16T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "headlineOriginal": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "元AI研究者が、OpenAIとAnthropicが競争力を維持するために安全基準を歪めたと主張",
+      "headlineOriginal": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+      "headlineOriginal": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+      "headlineOriginal": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+      "headlineOriginal": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Googleが初の専用最先端サイバーモデル「Titanium」をリリース",
+      "headlineOriginal": "Google launches Titanium, its first dedicated frontier cyber model",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "headlineOriginal": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "州司法長官らは、最先端のAIを規制するために新たな法律は必要ないとしている",
+      "headlineOriginal": "State AGs say they don’t need new laws to rein in frontier AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 633,
+    "itemsInPool": 675,
+    "clusters": 620,
+    "verifiedTopics": 13,
+    "unverifiedTopics": 607,
+    "elapsedMs": 22786
+  }
+}
