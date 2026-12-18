@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-19",
+      "title": "AI 最新まとめ 2026-12-19",
+      "threeLineSummary": [
+        "Anthropic wants to solve biology. It needs scientists’ help.",
+        "OpenAI adds live video chat to ChatGPT",
+        "Mistral 5. Nano and Flash"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-18T22:35:00.566Z"
+    },
+    {
       "date": "2026-12-18",
       "title": "AI 最新まとめ 2026-12-18",
       "threeLineSummary": [
@@ -1661,5 +1672,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-17T22:38:24.758Z"
+  "updatedAt": "2026-12-18T22:35:00.573Z"
 }
