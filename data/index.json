@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-20",
+      "title": "AI 最新まとめ 2026-12-20",
+      "threeLineSummary": [
+        "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+        "Anthropicは生物学の謎を解明したいと考えています。そのためには科学者の助けが必要です。",
+        "Geminiによる数学的証明の発見"
+      ],
+      "topicCount": 5,
+      "generatedAt": "2026-12-19T21:49:27.427Z"
+    },
+    {
       "date": "2026-12-19",
       "title": "AI 最新まとめ 2026-12-19",
       "threeLineSummary": [
@@ -1672,5 +1683,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-18T22:35:00.573Z"
+  "updatedAt": "2026-12-19T21:49:27.435Z"
 }
