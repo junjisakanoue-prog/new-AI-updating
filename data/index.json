@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-21",
+      "title": "AI 最新まとめ 2026-12-21",
+      "threeLineSummary": [
+        "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+        "Anthropicは生物学の謎を解明したいと考えています。そのためには科学者の助けが必要です。",
+        "OpenAIがChatGPTにライブビデオチャットを追加"
+      ],
+      "topicCount": 7,
+      "generatedAt": "2026-12-20T22:03:40.544Z"
+    },
+    {
       "date": "2026-12-20",
       "title": "AI 最新まとめ 2026-12-20",
       "threeLineSummary": [
@@ -1683,5 +1694,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-19T21:49:27.435Z"
+  "updatedAt": "2026-12-20T22:03:40.551Z"
 }

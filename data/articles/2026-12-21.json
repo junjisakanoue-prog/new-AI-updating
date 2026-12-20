@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T22:03:40.544Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-21",
+  "threeLineSummary": [
+    "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "Anthropicは生物学の謎を解明したいと考えています。そのためには科学者の助けが必要です。",
+    "OpenAIがChatGPTにライブビデオチャットを追加"
+  ],
+  "lead": "2026-12-21 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "body": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。\n\n初出は ITmedia AI+ [1]。Ars Technica AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「トークン」は、AIが文章を扱うときの文字のかたまり。利用料金はたいていこのトークン数で決まります。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Anthropicは生物学の謎を解明したいと考えています。そのためには科学者の助けが必要です。",
+      "body": "新しいプログラムでは、Claudeが生成した生物学の推測を追究するために、最大1億ドルが提供されます。\n\n初出は Ars Technica AI [1]。The Verge AI [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "OpenAIがChatGPTにライブビデオチャットを追加",
+      "body": "つまり、ユーザーはスマートフォンのカメラを使って周囲の状況をChatGPTに示し、その状況に基づいて回答を得ることができます。\n\n初出は TechCrunch AI [1]。OpenAI Blog [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Geminiによる数学的証明の発見",
+      "body": "アルゴリズムと理論\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "ボトルネックを解消：Model Specializerによる迅速なAIプロトタイピング",
+      "body": "ヘルス＆バイオサイエンス\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「API」は、自分のアプリやサービスからAIを呼び出して使うための接続口のことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "最新情報の把握：エージェントが仲介するAI研究における人間の監督を測定する",
+      "body": "OpenAIは、AI研究における人間の監督を測定し、実験を設計する際にCodexが行う意思決定と、研究者がそれらを特定できる頻度を追跡しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 6
+    },
+    {
+      "heading": "ChatGPTにインテリジェントUIを構築した方法",
+      "body": "OpenAIが新しい応答形式、サーバーサイドコンパイラー、クライアントランタイム、プラットフォームネイティブレンダラーを使用して、ChatGPTにインテリジェントUIを構築した方法をご覧ください。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供（2ソースで確認）",
+    "Anthropicは生物学の謎を解明したいと考えています。そのためには科学者の助けが必要です。（2ソースで確認）",
+    "OpenAIがChatGPTにライブビデオチャットを追加（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-18T22:33:36.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Ars Technica AI",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-18T16:33:45.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Ars Technica AI",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "domain": "arstechnica.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-18T17:00:22.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-18T13:00:03.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-18T16:00:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Mathematical proof discovery with Gemini",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Mathematical proof discovery with Gemini",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-18T19:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-18T16:53:57.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-18T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "『デューン』の監督が「この映画にAIは使われていない」と語る",
+      "headlineOriginal": "‘Dune’ director says ‘there’s no AI in the film’",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "RACER：LLMエージェントにおける探索ルールの役割に合わせた構築\n詳細はこちら：https://arxiv.org/html/2612.21493v1",
+      "headlineOriginal": "RACER: Role-Aligned Construction for Exploration Rules in LLM Agents\nRead more: https://arxiv.org/html/2612.21493v1",
+      "source": "Bluesky / @arxiv-cs-ai.bsky.social",
+      "url": "https://bsky.app/profile/arxiv-cs-ai.bsky.social/post/3n54yj6xetl2z",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ティモシー・シャラメがSNLの締めくくりでAIのガードレールを訴える",
+      "headlineOriginal": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "a16zのMartin Casado氏はAI分野で大成功を収め、独自の「ウエストワールド」を構築しています",
+      "headlineOriginal": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIが、数学における別の著名なミレニアム賞問題を解決したと主張",
+      "headlineOriginal": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "headlineOriginal": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "headlineOriginal": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています",
+      "headlineOriginal": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 72,
+    "itemsCollected": 92,
+    "itemsInPool": 121,
+    "clusters": 86,
+    "verifiedTopics": 12,
+    "unverifiedTopics": 74,
+    "elapsedMs": 26838
+  }
+}
