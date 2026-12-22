@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T23:38:26.832Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-23",
+  "threeLineSummary": [
+    "Anthropicが、3D機能を強化した新しいSonnetモデルとOpusモデルをリリース",
+    "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titaniu…",
+    "金融サービス向けの新ChatGPTがGPT-6.3 Astraでさらにスマートに"
+  ],
+  "lead": "2026-12-23 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Anthropicが、3D機能を強化した新しいSonnetモデルとOpusモデルをリリース",
+      "body": "料金は両方のモデルで同じままとなります。\n\n初出は TechCrunch AI [1]。The Verge AI [2]、Simon Willison [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "body": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。\n\n初出は ITmedia AI+ [1]。GIGAZINE [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。記事に出てくる「トークン」は、AIが文章を扱うときの文字のかたまり。利用料金はたいていこのトークン数で決まります。記事に出てくる「ベンチマーク」は、AIの性能を測るための共通テスト。学力テストの偏差値のようなものです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 2
+    },
+    {
+      "heading": "金融サービス向けの新ChatGPTがGPT-6.3 Astraでさらにスマートに",
+      "body": "GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesをご覧ください。より強力な財務的推論、改善された財務検索、企業スクリーニングツール、および拡張された財務データが特徴です。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「推論（インファレンス）」は、AIが実際に考えて答えを出す処理のこと。ここが速い・安いほど実用しやすくなります。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "Googleショッピングにおける埋め込みなしのトピック発見",
+      "body": "コンピュータビジョンシステム\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "AIエージェントにリアルタイムのセキュリティ監視を導入",
+      "body": "Google DeepMindの内蔵セキュリティ監視エージェントの早期評価。\n\n初出は DeepMind Blog [1]。",
+      "why_it_matters": "開発元の公式発表（DeepMind Blog）に基づく。",
+      "plain_explanation": "つまり、AIの安全性やリスクに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。自分が使っているサービスが該当するかどうかを確認しておくと安心です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "Mistral Discovery：科学者の手に委ねられた最先端のAI",
+      "body": "Mistral Discoveryは、当社の新しい科学研究チームです。物理学、化学、数学の科学者と共に構築されたオープンモデル、データセット、ツール。\n\n初出は Mistral AI [1]。",
+      "why_it_matters": "開発元の公式発表（Mistral AI）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 6
+    },
+    {
+      "heading": "OpenAIの安全性に関するアプローチの最新情報",
+      "body": "OpenAIは、トレーニング実行の開始または一時停止のタイミングを決定するために、安全性に関する事例を活用しています。チームがアライメント、封じ込め、モニタリングをどのように評価するかを説明します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "Anthropicが、3D機能を強化した新しいSonnetモデルとOpusモデルをリリース（3ソースで確認）",
+    "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう（2ソースで確認）",
+    "金融サービス向けの新ChatGPTがGPT-6.3 Astraでさらにスマートに（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-21T19:30:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "The Verge AI",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-21T19:00:00.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Simon Willison",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-21T23:47:39.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-22T00:30:17.000Z"
+        },
+        {
+          "n": 2,
+          "source": "GIGAZINE",
+          "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+          "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-22T02:14:00.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能",
+          "url": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-22T01:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Embedding-free topic discovery in Google Shopping",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Embedding-free topic discovery in Google Shopping",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T15:57:40.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Bringing real-time security oversight to AI agents",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T14:02:46.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Mistral AI",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "domain": "mistral.ai",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T12:00:42.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "An update on OpenAI’s approach to safety cases",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T12:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+      "headlineOriginal": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "headlineOriginal": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Grammarlyが、AIによる「専門家による校正」機能をめぐる著者からの訴訟を和解",
+      "headlineOriginal": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "headlineOriginal": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
+      "headlineOriginal": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "headlineOriginal": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+      "headlineOriginal": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+      "headlineOriginal": "データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 1155,
+    "itemsInPool": 1180,
+    "clusters": 1139,
+    "verifiedTopics": 10,
+    "unverifiedTopics": 1129,
+    "elapsedMs": 21695
+  }
+}
