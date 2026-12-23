@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-24",
+      "title": "AI 最新まとめ 2026-12-24",
+      "threeLineSummary": [
+        "世界に命を吹き込む",
+        "金融サービス向け新ChatGPTがGPT-6.3 Astraでさらにスマートに",
+        "Googleショッピングにおける埋め込みなしのトピック発見"
+      ],
+      "topicCount": 6,
+      "generatedAt": "2026-12-23T23:38:00.360Z"
+    },
+    {
       "date": "2026-12-23",
       "title": "AI 最新まとめ 2026-12-23",
       "threeLineSummary": [
@@ -1716,5 +1727,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-22T23:38:26.839Z"
+  "updatedAt": "2026-12-23T23:38:00.365Z"
 }

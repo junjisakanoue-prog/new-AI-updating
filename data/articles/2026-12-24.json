@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T23:38:00.360Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-24",
+  "threeLineSummary": [
+    "世界に命を吹き込む",
+    "金融サービス向け新ChatGPTがGPT-6.3 Astraでさらにスマートに",
+    "Googleショッピングにおける埋め込みなしのトピック発見"
+  ],
+  "lead": "2026-12-24 時点で、複数ソースの裏取りが取れた AI 関連トピック 6 件をまとめた。",
+  "sections": [
+    {
+      "heading": "世界に命を吹き込む",
+      "body": "アーティストがAIを活用して完全に編集可能なアニメーションを作成・洗練する方法をより深くご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 1
+    },
+    {
+      "heading": "金融サービス向け新ChatGPTがGPT-6.3 Astraでさらにスマートに",
+      "body": "GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesをご覧ください。より強力な財務的推論、改善された財務検索、企業スクリーニングツール、および拡張された財務データが特徴です。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「推論（インファレンス）」は、AIが実際に考えて答えを出す処理のこと。ここが速い・安いほど実用しやすくなります。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    },
+    {
+      "heading": "Googleショッピングにおける埋め込みなしのトピック発見",
+      "body": "コンピュータビジョンシステム\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "AIエージェントにリアルタイムのセキュリティ監視を導入",
+      "body": "Google DeepMindの内蔵セキュリティ監視エージェントの早期評価。\n\n初出は DeepMind Blog [1]。",
+      "why_it_matters": "開発元の公式発表（DeepMind Blog）に基づく。",
+      "plain_explanation": "つまり、AIの安全性やリスクに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。自分が使っているサービスが該当するかどうかを確認しておくと安心です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Mistral Discovery：科学者の手に委ねられた最先端のAI",
+      "body": "Mistral Discoveryは、当社の新しい科学研究チームです。物理学、化学、数学の科学者と共に構築されたオープンモデル、データセット、ツール。\n\n初出は Mistral AI [1]。",
+      "why_it_matters": "開発元の公式発表（Mistral AI）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 5
+    },
+    {
+      "heading": "OpenAIの安全性に関するアプローチの最新情報",
+      "body": "OpenAIは、トレーニング実行の開始または一時停止のタイミングを決定するために、安全性に関する事例を活用しています。チームがアライメント、封じ込め、モニタリングをどのように評価するかを説明します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 6
+    }
+  ],
+  "xPosts": [
+    "世界に命を吹き込む（公式発表）",
+    "金融サービス向け新ChatGPTがGPT-6.3 Astraでさらにスマートに（公式発表）",
+    "Googleショッピングにおける埋め込みなしのトピック発見（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Animating worlds",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "Embedding-free topic discovery in Google Shopping",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Embedding-free topic discovery in Google Shopping",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T15:57:40.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "Bringing real-time security oversight to AI agents",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T14:02:46.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Mistral AI",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "domain": "mistral.ai",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T12:00:42.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "An update on OpenAI’s approach to safety cases",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T12:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "headlineOriginal": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "headlineOriginal": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "サム・アルトマン氏が新しい連邦機関の設立を提案。AIの安全性は「連邦政府の注目を必要としている」と述べる",
+      "headlineOriginal": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "headlineOriginal": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "headlineOriginal": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+      "headlineOriginal": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Anthropic社内では、AIエージェントが主導権を握り、人間が追いつこうとしている",
+      "headlineOriginal": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「アメリカ英語の使用を避ける」：AIに関する苦情が殺到する中、英国の裁判官がより適切なプロンプトを提案",
+      "headlineOriginal": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 625,
+    "itemsInPool": 676,
+    "clusters": 616,
+    "verifiedTopics": 6,
+    "unverifiedTopics": 610,
+    "elapsedMs": 33085
+  }
+}
