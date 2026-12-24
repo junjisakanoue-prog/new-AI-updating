@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T23:19:42.165Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-25",
+  "threeLineSummary": [
+    "クロードは今、大量の数学の宿題をやるのを拒否しています。",
+    "世界に命を吹き込む",
+    "別の機械のためのソネット"
+  ],
+  "lead": "2026-12-25 時点で、複数ソースの裏取りが取れた AI 関連トピック 7 件をまとめた。",
+  "sections": [
+    {
+      "heading": "クロードは今、大量の数学の宿題をやるのを拒否しています。",
+      "body": "月曜日、AnthropicはClaude Opus 5.6とClaude Sonnet 5.6をリリースしました。これらは、同社がこれまでに一般公開した中で最も知的で高性能な2つのAIモデルです。どうやら、その能力があまりにも高かったため、同社はそれらの機能を制限せざるを得なかったようです。Anthropicは、Claudeが新しいAIモデルの事前トレーニングを支援することをブロックし、「慎重な」保護措置と呼ぶものを導入しました […]\n\n初出は The Verge AI [1]。Simon Willison [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 1
+    },
+    {
+      "heading": "世界に命を吹き込む",
+      "body": "アーティストがAIを活用して完全に編集可能なアニメーションを作成・改良する方法をより深くご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "別の機械のためのソネット",
+      "body": "OpenAIは、AIエージェントのチームにおける予期せぬ創造的および社会的行動を調査し、アライメントと制御への影響を探っています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 3
+    },
+    {
+      "heading": "金融サービス向け新ChatGPTがGPT-6.3 Astraでさらにスマートに",
+      "body": "GPT-6.3 Astraを搭載した、金融サービス向けの新ChatGPTをご覧ください。より強力な財務推論、強化された財務検索、企業スクリーニングツール、充実した財務データが特徴です。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「推論（インファレンス）」は、AIが実際に考えて答えを出す処理のこと。ここが速い・安いほど実用しやすくなります。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 4
+    },
+    {
+      "heading": "Googleショッピングにおける埋め込みなしのトピック検出",
+      "body": "コンピュータビジョンシステム\n\n初出は Google Research [1]。",
+      "why_it_matters": "開発元の公式発表（Google Research）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 5
+    },
+    {
+      "heading": "AIエージェントにリアルタイムのセキュリティ監視を導入",
+      "body": "Google DeepMindの内蔵セキュリティ監視エージェントの早期評価。\n\n初出は DeepMind Blog [1]。",
+      "why_it_matters": "開発元の公式発表（DeepMind Blog）に基づく。",
+      "plain_explanation": "つまり、AIの安全性やリスクに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。自分が使っているサービスが該当するかどうかを確認しておくと安心です。",
+      "topic_index": 6
+    },
+    {
+      "heading": "Mistral Discovery：科学者の手に委ねられた最先端のAI",
+      "body": "Mistral Discoveryは、科学分野における当社の新しい研究チームです。物理学、化学、数学の科学者とともに構築されたオープンモデル、データセット、ツール。\n\n初出は Mistral AI [1]。",
+      "why_it_matters": "開発元の公式発表（Mistral AI）に基づく。",
+      "plain_explanation": "つまり、研究段階の成果で、すぐ製品になるとは限らない話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今すぐ影響はありませんが、今後の製品に反映されていく可能性があります。",
+      "topic_index": 7
+    }
+  ],
+  "xPosts": [
+    "クロードは今、大量の数学の宿題をやるのを拒否しています。（2ソースで確認）",
+    "世界に命を吹き込む（公式発表）",
+    "別の機械のためのソネット（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Claude is refusing to do a ton of math now",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "The Verge AI",
+          "title": "Claude is refusing to do a ton of math now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "domain": "theverge.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-23T15:13:22.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Simon Willison",
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-21T23:59:32.000Z"
+        },
+        {
+          "n": 3,
+          "source": "Simon Willison",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-21T23:47:39.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Animating worlds",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "A Sonnet for Another Machine",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "headline": "Embedding-free topic discovery in Google Shopping",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google Research",
+          "title": "Embedding-free topic discovery in Google Shopping",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "domain": "research.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T15:57:40.000Z"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "headline": "Bringing real-time security oversight to AI agents",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T14:02:46.000Z"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Mistral AI",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "domain": "mistral.ai",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-22T12:00:42.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "headlineOriginal": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIの反資本主義的詩人AIエージェントを擁護して",
+      "headlineOriginal": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "headlineOriginal": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "headlineOriginal": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
+      "headlineOriginal": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Rabbit R1がOS3ソフトウェアの刷新で「生まれ変わる」",
+      "headlineOriginal": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "リウマチ学分野の査読報告書に掲載されたAI生成テキスト",
+      "headlineOriginal": "AI-generated text in published peer review reports in rheumatology",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37923",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "テクノロジーが今年私たちを気が狂いそうにさせた理由",
+      "headlineOriginal": "Why tech made us feel insane this year",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 72,
+    "itemsCollected": 633,
+    "itemsInPool": 659,
+    "clusters": 619,
+    "verifiedTopics": 9,
+    "unverifiedTopics": 610,
+    "elapsedMs": 27145
+  }
+}
