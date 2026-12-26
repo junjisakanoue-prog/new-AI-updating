@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T22:34:31.272Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-27",
+  "threeLineSummary": [
+    "世界をアニメーション化する",
+    "別の機械のためのソネット"
+  ],
+  "lead": "2026-12-27 時点で、複数ソースの裏取りが取れた AI 関連トピック 2 件をまとめた。",
+  "sections": [
+    {
+      "heading": "世界をアニメーション化する",
+      "body": "アーティストがAIを活用して完全に編集可能なアニメーションを作成し、洗練させる方法をより深くご紹介します。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 1
+    },
+    {
+      "heading": "別の機械のためのソネット",
+      "body": "OpenAIは、AIエージェントのチームにおける予期せぬ創造的および社会的行動を調査し、アライメントと制御への影響を探求しています。\n\n初出は OpenAI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（OpenAI Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。記事に出てくる「エージェント」は、AIが自分でツールを使い、複数の手順を順番にこなして作業を代行する仕組みのことです。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    }
+  ],
+  "xPosts": [
+    "世界をアニメーション化する（公式発表）",
+    "別の機械のためのソネット（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Animating worlds",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "A Sonnet for Another Machine",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "OpenAI Blog",
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "domain": "openai.com",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-23T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "北朝鮮の仮想通貨ハッキングはAIとソーシャルエンジニアリングによって行われていると報告されている",
+      "headlineOriginal": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ユーザーが反論すると、AIチャットボットが安全な医療アドバイスをやめるという調査結果",
+      "headlineOriginal": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2026年は、AIペース・クウィッティングが一般的になった年でした。",
+      "headlineOriginal": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "headlineOriginal": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "headlineOriginal": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ジェンソン・ファン氏と創業者神話の闇",
+      "headlineOriginal": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "headlineOriginal": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "headlineOriginal": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 101,
+    "itemsInPool": 101,
+    "clusters": 94,
+    "verifiedTopics": 2,
+    "unverifiedTopics": 92,
+    "elapsedMs": 21037
+  }
+}
