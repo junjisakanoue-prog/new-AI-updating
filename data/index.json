@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "date": "2026-12-28",
+      "title": "AI 最新まとめ 2026-12-28",
+      "threeLineSummary": [
+        "Gemini専用の暗号解析保護措置"
+      ],
+      "topicCount": 1,
+      "generatedAt": "2026-12-27T22:44:47.135Z"
+    },
+    {
       "date": "2026-12-27",
       "title": "AI 最新まとめ 2026-12-27",
       "threeLineSummary": [
@@ -1759,5 +1768,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-26T22:34:31.279Z"
+  "updatedAt": "2026-12-27T22:44:47.143Z"
 }

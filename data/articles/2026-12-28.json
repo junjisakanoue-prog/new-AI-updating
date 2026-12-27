@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:44:47.135Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-28",
+  "threeLineSummary": [
+    "Gemini専用の暗号解析保護措置"
+  ],
+  "lead": "2026-12-28 時点で、複数ソースの裏取りが取れた AI 関連トピック 1 件をまとめた。",
+  "sections": [
+    {
+      "heading": "Gemini専用の暗号解析保護措置",
+      "body": "Gemini専用の暗号解析対策\n\n初出は DeepMind Blog [1]。",
+      "why_it_matters": "開発元の公式発表（DeepMind Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 1
+    }
+  ],
+  "xPosts": [
+    "Gemini専用の暗号解析保護措置（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "Dedicated cryptanalysis safeguards for Gemini",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-27T14:50:31.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "headlineOriginal": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "headlineOriginal": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "headlineOriginal": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+      "headlineOriginal": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "headlineOriginal": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+      "headlineOriginal": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています。",
+      "headlineOriginal": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える",
+      "headlineOriginal": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 84,
+    "itemsInPool": 84,
+    "clusters": 78,
+    "verifiedTopics": 1,
+    "unverifiedTopics": 77,
+    "elapsedMs": 16716
+  }
+}
