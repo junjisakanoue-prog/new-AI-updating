@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T02:08:04.399Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-29",
+  "threeLineSummary": [
+    "2027年の目標を達成するための6つの方法（検索編）",
+    "Gemini専用の暗号解析保護対策"
+  ],
+  "lead": "2026-12-29 時点で、複数ソースの裏取りが取れた AI 関連トピック 2 件をまとめた。",
+  "sections": [
+    {
+      "heading": "2027年の目標を達成するための6つの方法（検索編）",
+      "body": "AIモード、Search Live、パーソナルインテリジェンス、Googleフライトが、2027年の新年の抱負の達成にどのように役立つかをご覧ください。\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 1
+    },
+    {
+      "heading": "Gemini専用の暗号解析保護対策",
+      "body": "Gemini専用の暗号解析保護措置\n\n初出は DeepMind Blog [1]。",
+      "why_it_matters": "開発元の公式発表（DeepMind Blog）に基づく。",
+      "plain_explanation": "つまり、AI業界の動きに関する話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。今の時点では、こういう動きがあると知っておけば十分です。",
+      "topic_index": 2
+    }
+  ],
+  "xPosts": [
+    "2027年の目標を達成するための6つの方法（検索編）（公式発表）",
+    "Gemini専用の暗号解析保護対策（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "6 ways to stick to your 2027 resolutions with Search",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-28T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "Dedicated cryptanalysis safeguards for Gemini",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "domain": "deepmind.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-27T14:50:31.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "headlineOriginal": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "headlineOriginal": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "headlineOriginal": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2027年にAIが労働者に与えるものは、修正すべきセキュリティホールが増えることかもしれません",
+      "headlineOriginal": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "headlineOriginal": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "source": "ITmedia AI+",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "単語を当てるゲームでAIを制御できるでしょうか？",
+      "headlineOriginal": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "OpenAIがロードマップを発表したとき：2027年のAI創業者への5つの教訓",
+      "headlineOriginal": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "トランプ大統領、AI輸出規制強化法案への署名を拒否。しかし法律化は容認",
+      "headlineOriginal": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 98,
+    "itemsInPool": 98,
+    "clusters": 91,
+    "verifiedTopics": 2,
+    "unverifiedTopics": 89,
+    "elapsedMs": 25790
+  }
+}
