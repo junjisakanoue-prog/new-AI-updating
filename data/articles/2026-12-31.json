@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:15:13.174Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2026-12-31",
+  "threeLineSummary": [
+    "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+    "GoogleドキュメントのAIポップアップを非表示にする方法",
+    "2026年12月に発表した最新のAIニュース"
+  ],
+  "lead": "2026-12-31 時点で、複数ソースの裏取りが取れた AI 関連トピック 3 件をまとめた。",
+  "sections": [
+    {
+      "heading": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "body": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。\n\n初出は ITmedia AI+ [1]。ITmedia AI+ [2]、GIGAZINE [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、AIの安全性やリスクに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。自分が使っているサービスが該当するかどうかを確認しておくと安心です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "GoogleドキュメントのAIポップアップを非表示にする方法",
+      "body": "厄介な「Geminiで書く」ポップアップを消すために必要な手順は次のとおりです。\n\n初出は TechCrunch AI [1]。Google AI Blog [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "2026年12月に発表した最新のAIニュース",
+      "body": "2026年12月のGoogleの最新AIアップデートをご紹介します\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    }
+  ],
+  "xPosts": [
+    "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で（3ソースで確認）",
+    "GoogleドキュメントのAIポップアップを非表示にする方法（2ソースで確認）",
+    "2026年12月に発表した最新のAIニュース（公式発表）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+          "domain": "kn.itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-30T00:00:20.000Z"
+        },
+        {
+          "n": 2,
+          "source": "ITmedia AI+",
+          "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-29T22:29:31.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+          "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-30T07:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-30T15:27:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Google AI Blog",
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "The latest AI news we announced in December 2026",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "headlineOriginal": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "headlineOriginal": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "GoogleのGemini AIコード漏洩事件、FBIが捜査中",
+      "headlineOriginal": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Nvidiaが資金提供したAI企業が急増。しかし今ではそれらの企業を見捨てようとしているかもしれない",
+      "headlineOriginal": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIがすべてをハッキングした年",
+      "headlineOriginal": "The year AI hacked it all",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Googleが、発売時に大々的に宣伝したPixelのAI機能をまた一つ撤廃",
+      "headlineOriginal": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "MetaはAIに関する明るい話を宣伝してきたが、その最高AI責任者は非公開の場で異なる見解を示した。",
+      "headlineOriginal": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "調査し、しつこく食い下がり、記事を公開しました。2026年の当社の注目スクープ",
+      "headlineOriginal": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 36,
+    "itemsCollected": 479,
+    "itemsInPool": 538,
+    "clusters": 468,
+    "verifiedTopics": 3,
+    "unverifiedTopics": 465,
+    "elapsedMs": 22113
+  }
+}
