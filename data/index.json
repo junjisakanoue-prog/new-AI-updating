@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2027-01-02",
+      "title": "AI 最新まとめ 2027-01-02",
+      "threeLineSummary": [
+        "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+        "GoogleドキュメントのAIポップアップを非表示にする方法",
+        "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコス…"
+      ],
+      "topicCount": 4,
+      "generatedAt": "2027-01-02T00:24:52.710Z"
+    },
+    {
       "date": "2027-01-01",
       "title": "AI 最新まとめ 2027-01-01",
       "threeLineSummary": [
@@ -1811,5 +1822,5 @@
       "generatedAt": "2026-07-20T11:23:31.466Z"
     }
   ],
-  "updatedAt": "2026-12-31T23:57:50.520Z"
+  "updatedAt": "2027-01-02T00:24:52.717Z"
 }

@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T00:24:52.710Z",
+  "generator": "fallback:extractive+mymemory",
+  "title": "AI 最新まとめ 2027-01-02",
+  "threeLineSummary": [
+    "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+    "GoogleドキュメントのAIポップアップを非表示にする方法",
+    "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコス…"
+  ],
+  "lead": "2027-01-02 時点で、複数ソースの裏取りが取れた AI 関連トピック 4 件をまとめた。",
+  "sections": [
+    {
+      "heading": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "body": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。\n\n初出は ITmedia AI+ [1]。ITmedia AI+ [2]、GIGAZINE [3] でも同内容が報じられている。",
+      "why_it_matters": "独立した 3 ソースで確認済み（確度: 高）。",
+      "plain_explanation": "つまり、AIの安全性やリスクに関する話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。自分が使っているサービスが該当するかどうかを確認しておくと安心です。",
+      "topic_index": 1
+    },
+    {
+      "heading": "GoogleドキュメントのAIポップアップを非表示にする方法",
+      "body": "厄介な「Geminiで書く」ポップアップを消すために必要な手順は次のとおりです。\n\n初出は TechCrunch AI [1]。Google AI Blog [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: やや高）。",
+      "plain_explanation": "つまり、AIをめぐるルールや法的な争いの話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。結果によっては、使えるサービスや条件が変わることがあります。",
+      "topic_index": 2
+    },
+    {
+      "heading": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "body": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。 続きを読む...\n\n初出は GIGAZINE [1]。Simon Willison [2] でも同内容が報じられている。",
+      "why_it_matters": "独立した 2 ソースで確認済み（確度: 中）。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。複数のメディアが同じ内容を報じているため、情報としては比較的確かです。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 3
+    },
+    {
+      "heading": "2026年12月に発表した最新のAI関連ニュース",
+      "body": "2026年12月のGoogleの最新AIアップデートをご紹介します\n\n初出は Google AI Blog [1]。",
+      "why_it_matters": "開発元の公式発表（Google AI Blog）に基づく。",
+      "plain_explanation": "つまり、新しい機能やモデルが使えるようになった、という話です。これは開発元自身が公式に発表した内容なので、情報としては確定しています。実際に触れるようになったタイミングで試すと、違いが分かりやすいはずです。",
+      "topic_index": 4
+    }
+  ],
+  "xPosts": [
+    "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で（3ソースで確認）",
+    "GoogleドキュメントのAIポップアップを非表示にする方法（2ソースで確認）",
+    "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好（2ソースで確認）"
+  ],
+  "topics": [
+    {
+      "index": 1,
+      "headline": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "confidence": "high",
+      "domainCount": 3,
+      "socialCount": 0,
+      "sourceCount": 3,
+      "sources": [
+        {
+          "n": 1,
+          "source": "ITmedia AI+",
+          "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+          "domain": "kn.itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-30T00:00:20.000Z"
+        },
+        {
+          "n": 2,
+          "source": "ITmedia AI+",
+          "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+          "domain": "itmedia.co.jp",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-29T22:29:31.000Z"
+        },
+        {
+          "n": 3,
+          "source": "GIGAZINE",
+          "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+          "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2026-12-30T07:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "confidence": "medium-high",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "TechCrunch AI",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "domain": "techcrunch.com",
+          "tier": 1,
+          "kind": "press",
+          "publishedAt": "2026-12-30T15:27:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Google AI Blog",
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "headline": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "confidence": "medium",
+      "domainCount": 2,
+      "socialCount": 0,
+      "sourceCount": 2,
+      "sources": [
+        {
+          "n": 1,
+          "source": "GIGAZINE",
+          "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+          "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+          "domain": "gigazine.net",
+          "tier": 2,
+          "kind": "press",
+          "publishedAt": "2027-01-01T06:54:00.000Z"
+        },
+        {
+          "n": 2,
+          "source": "Simon Willison",
+          "title": "Grok 5 and River-1-Base",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "domain": "simonwillison.net",
+          "tier": 2,
+          "kind": "blog",
+          "publishedAt": "2026-12-31T23:33:36.000Z"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "headline": "The latest AI news we announced in December 2026",
+      "confidence": "primary",
+      "domainCount": 1,
+      "socialCount": 0,
+      "sourceCount": 1,
+      "sources": [
+        {
+          "n": 1,
+          "source": "Google AI Blog",
+          "title": "The latest AI news we announced in December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "domain": "blog.google",
+          "tier": 1,
+          "kind": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "headline": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "headlineOriginal": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Plaudによると、ハッカーがあなたの非公開の録音や会話にアクセスした可能性があるとのことです",
+      "headlineOriginal": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "headlineOriginal": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "Anthropic社が「意図せず」チャットと位置情報を第三者に送信したと発表",
+      "headlineOriginal": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "2027年の新しいテクノロジー法をご紹介",
+      "headlineOriginal": "Meet the new tech laws of 2027",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "フィジカルAIにとって大きな年となった今年は、成長の鈍化が起こる可能性を示す兆候も見られました。",
+      "headlineOriginal": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "headlineOriginal": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "note": "単一ソースのみ。裏取り待ち。"
+    },
+    {
+      "headline": "AIは、専門家でさえ奇妙だと感じるような数学を生み出しています",
+      "headlineOriginal": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "note": "単一ソースのみ。裏取り待ち。"
+    }
+  ],
+  "stats": {
+    "windowHours": 96,
+    "itemsCollected": 506,
+    "itemsInPool": 506,
+    "clusters": 495,
+    "verifiedTopics": 4,
+    "unverifiedTopics": 491,
+    "elapsedMs": 21013
+  }
+}
